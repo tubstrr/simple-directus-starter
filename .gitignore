@@ -79,3 +79,5 @@ src/directus/extensions/.registry
 
 # Dependencies
 node_modules*
+
+etc/data*

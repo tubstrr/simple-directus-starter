@@ -1,4 +1,4 @@
-FROM directus/directus:11.12.0
+FROM directus/directus:11.13.4
 
 USER root
 
